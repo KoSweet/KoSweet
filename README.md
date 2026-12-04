@@ -32,7 +32,7 @@ Earlier: a meeting assistant for a Tokyo university (speaker diarization + LLM s
 - **Routing:** character has a LoRA → ComfyUI SDXL + LoRA on RunPod serverless; no LoRA → image-edit path (Seedream 4.5, anchored on the reference image) → text-to-image fallback.
 - **Settlement:** **completion webhooks are idempotent** (checked against the stored job id), retry silently up to 5×, then refund. A sweep catches jobs stuck after lost webhooks.
 - **Cold start:** moved always-on RunPod pods to serverless; baked ComfyUI + custom nodes into the image, models on a network volume, FlashBoot, scale-to-zero: **4–5 min → ~2 min**.
-- **Infra:** redesigned the AWS architecture (EC2, S3, Lambda, CloudFront) for **~35% lower infrastructure cost** with higher throughput.
+- **GPU cost:** moving GPU inference to RunPod cut compute cost **~35%**. RunPod Serverless with async webhooks then cut idle GPU cost further and removed a 150 s request timeout.
 
 **LoRA pipeline:** admin "LoRA Studio" with 20–36 min training, a validation grid and one-click deploy.  
 A pink-haired character kept rendering blonde because 24 of 30 captions said "pink hair", so the LoRA tied the colour to the words, not the character. Removed colour from the captions and retrained: **16/16 pink, validation 6/6**.
