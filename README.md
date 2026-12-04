@@ -4,7 +4,8 @@
 
 I've spent 5+ years shipping LLM, image-generation and edge vision systems for clients in Japan and the UAE. I owned a production image-generation backend, cut GPU cold starts from 4–5 minutes to about 2, and deployed computer vision on NVIDIA Jetson in factories and stores.
 
-📍 Based in Bangkok · Open to roles in Singapore, Thailand, Japan, Malaysia or remote
+📍 Based in Bangkok · Open to roles in Singapore, Thailand, Japan, Malaysia or remote  
+🌐 **Portfolio and case studies: [kosweet.vercel.app](https://kosweet.vercel.app)**
 
 ### Selected projects
 
@@ -60,4 +61,4 @@ A pink-haired character kept rendering blonde because 24 of 30 captions said "pi
 
 ### 📫 Contact
 
-[LinkedIn](https://www.linkedin.com/in/kaung-khant-kyaw-280350166) · [Kaggle](https://www.kaggle.com/kosweet) · kksweet1999@gmail.com
+[Portfolio](https://kosweet.vercel.app) · [LinkedIn](https://www.linkedin.com/in/kaung-khant-kyaw-280350166) · [Kaggle](https://www.kaggle.com/kosweet) · kksweet1999@gmail.com
